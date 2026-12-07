@@ -1,0 +1,29 @@
+# Dataset (too large for GitHub)
+dataset/
+
+# Trained model (use Git LFS or re-train locally)
+models/*.keras
+models/*.h5
+
+# NumPy data arrays
+outputs/*.npy
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.env
+venv/
+env/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,146 @@
+{
+  "drum_beat_1": {
+    "file": "drum_beat_1.mid",
+    "description": "Moderate groove \u2014 balanced kick/snare/hi-hat (temperature 0.8)",
+    "bpm": 120,
+    "temperature": 0.8,
+    "steps": 128,
+    "A_coherence": {
+      "unique_token_ratio": 0.1016,
+      "max_consecutive_repeat": 7,
+      "silence_ratio": 0.2109,
+      "coherence_score": 0.0801
+    },
+    "B_rhythm": {
+      "instrument_density": {
+        "Kick": 0.1641,
+        "Snare": 0.6562,
+        "X-Stick": 0.0312,
+        "HH-Closed": 0.1484,
+        "HH-Open": 0.0,
+        "Crash": 0.0,
+        "Ride": 0.0078,
+        "Tom": 0.0078,
+        "Clap": 0.0
+      },
+      "kick_dominant_period_steps": 16,
+      "snare_dominant_period_steps": 11,
+      "rhythmic_variation_std": 0.1281
+    },
+    "C_originality": {
+      "ngram_window": 16,
+      "total_gen_ngrams": 112,
+      "exact_matches_in_training": 0,
+      "exact_match_ratio": 0.0,
+      "originality_score": 1.0
+    },
+    "D_consistency": {
+      "kick_ratio": 0.1641,
+      "snare_ratio": 0.6562,
+      "crash_ratio": 0.0,
+      "hihat_conflict_ratio": 0.0,
+      "backbone_adequate": true,
+      "consistency_flags": {
+        "crash_overuse": false,
+        "hihat_conflict": false,
+        "low_backbone": false
+      }
+    }
+  },
+  "drum_beat_2": {
+    "file": "drum_beat_2.mid",
+    "description": "Dense, busy pattern \u2014 high rhythmic complexity (temperature 1.2)",
+    "bpm": 140,
+    "temperature": 1.2,
+    "steps": 128,
+    "A_coherence": {
+      "unique_token_ratio": 0.2031,
+      "max_consecutive_repeat": 4,
+      "silence_ratio": 0.3594,
+      "coherence_score": 0.1301
+    },
+    "B_rhythm": {
+      "instrument_density": {
+        "Kick": 0.1641,
+        "Snare": 0.2422,
+        "X-Stick": 0.0703,
+        "HH-Closed": 0.1719,
+        "HH-Open": 0.0078,
+        "Crash": 0.0078,
+        "Ride": 0.2188,
+        "Tom": 0.1406,
+        "Clap": 0.0
+      },
+      "kick_dominant_period_steps": 15,
+      "snare_dominant_period_steps": 4,
+      "rhythmic_variation_std": 0.1198
+    },
+    "C_originality": {
+      "ngram_window": 16,
+      "total_gen_ngrams": 112,
+      "exact_matches_in_training": 0,
+      "exact_match_ratio": 0.0,
+      "originality_score": 1.0
+    },
+    "D_consistency": {
+      "kick_ratio": 0.1641,
+      "snare_ratio": 0.2422,
+      "crash_ratio": 0.0078,
+      "hihat_conflict_ratio": 0.0,
+      "backbone_adequate": true,
+      "consistency_flags": {
+        "crash_overuse": false,
+        "hihat_conflict": false,
+        "low_backbone": false
+      }
+    }
+  },
+  "drum_beat_3": {
+    "file": "drum_beat_3.mid",
+    "description": "Sparse, minimal pattern \u2014 low density groove (temperature 0.5)",
+    "bpm": 90,
+    "temperature": 0.5,
+    "steps": 128,
+    "A_coherence": {
+      "unique_token_ratio": 0.0547,
+      "max_consecutive_repeat": 7,
+      "silence_ratio": 0.2188,
+      "coherence_score": 0.0427
+    },
+    "B_rhythm": {
+      "instrument_density": {
+        "Kick": 0.0859,
+        "Snare": 0.75,
+        "X-Stick": 0.0,
+        "HH-Closed": 0.0312,
+        "HH-Open": 0.0,
+        "Crash": 0.0,
+        "Ride": 0.0,
+        "Tom": 0.0,
+        "Clap": 0.0
+      },
+      "kick_dominant_period_steps": 9,
+      "snare_dominant_period_steps": 1,
+      "rhythmic_variation_std": 0.0619
+    },
+    "C_originality": {
+      "ngram_window": 16,
+      "total_gen_ngrams": 112,
+      "exact_matches_in_training": 0,
+      "exact_match_ratio": 0.0,
+      "originality_score": 1.0
+    },
+    "D_consistency": {
+      "kick_ratio": 0.0859,
+      "snare_ratio": 0.75,
+      "crash_ratio": 0.0,
+      "hihat_conflict_ratio": 0.0,
+      "backbone_adequate": true,
+      "consistency_flags": {
+        "crash_overuse": false,
+        "hihat_conflict": false,
+        "low_backbone": false
+      }
+    }
+  }
+}

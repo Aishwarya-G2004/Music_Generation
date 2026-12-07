@@ -1,0 +1,11 @@
+{
+  "midi_files_found": 1150,
+  "files_processed": 552,
+  "files_skipped": 598,
+  "total_sequences": 361533,
+  "train_sequences": 325379,
+  "val_sequences": 36154,
+  "sequence_length": 32,
+  "vocab_size": 512,
+  "num_instruments": 9
+}

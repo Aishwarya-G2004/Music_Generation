@@ -1,0 +1,62 @@
+[
+  {
+    "file": "drum_beat_1.mid",
+    "description": "Moderate groove \u2014 balanced kick/snare/hi-hat (temperature 0.8)",
+    "temperature": 0.8,
+    "bpm": 120,
+    "total_steps": 128,
+    "active_steps": 101,
+    "rhythmic_density": 0.789,
+    "instrument_hit_counts": {
+      "kick": 21,
+      "snare": 84,
+      "cross_stick": 4,
+      "hihat_closed": 19,
+      "hihat_open": 0,
+      "crash": 0,
+      "ride": 1,
+      "tom": 1,
+      "clap": 0
+    }
+  },
+  {
+    "file": "drum_beat_2.mid",
+    "description": "Dense, busy pattern \u2014 high rhythmic complexity (temperature 1.2)",
+    "temperature": 1.2,
+    "bpm": 140,
+    "total_steps": 128,
+    "active_steps": 82,
+    "rhythmic_density": 0.641,
+    "instrument_hit_counts": {
+      "kick": 21,
+      "snare": 31,
+      "cross_stick": 9,
+      "hihat_closed": 22,
+      "hihat_open": 1,
+      "crash": 1,
+      "ride": 28,
+      "tom": 18,
+      "clap": 0
+    }
+  },
+  {
+    "file": "drum_beat_3.mid",
+    "description": "Sparse, minimal pattern \u2014 low density groove (temperature 0.5)",
+    "temperature": 0.5,
+    "bpm": 90,
+    "total_steps": 128,
+    "active_steps": 100,
+    "rhythmic_density": 0.781,
+    "instrument_hit_counts": {
+      "kick": 11,
+      "snare": 96,
+      "cross_stick": 0,
+      "hihat_closed": 4,
+      "hihat_open": 0,
+      "crash": 0,
+      "ride": 0,
+      "tom": 0,
+      "clap": 0
+    }
+  }
+]
